@@ -8,7 +8,7 @@ executors:
     parameters:
       ruby-version:
         description: "ruby version tag"
-        default: "3.4.4"
+        default: "4.0.10"
         type: string
       postgres-version:
         description: "postgres version tag"
@@ -71,9 +71,10 @@ workflows:
           matrix:
             parameters:
               ruby-version:
-                - "3.4.4"
-                - "3.3.7"
-                - "3.2.8"
+                - "4.0.10"
+                - "3.4.13"
+                - "3.3.14"
+                - "3.3.13"
       - rubocop
       - yard
       - release:
